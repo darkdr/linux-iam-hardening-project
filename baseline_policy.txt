@@ -1,0 +1,3 @@
+- dev: full access to /project
+- auditor: read-only access
+- admin: full sudo access
